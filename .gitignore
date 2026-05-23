@@ -1,0 +1,14 @@
+.idea/
+.ai/
+LLG/
+token-monitor/
+Personal/*
+.claude/
+.vscode/
+table-dict/
+.DS_Store
+*.swp
+settings.jsondeepseek
+settings.jsonxiaomi
+BI新人必读.docx
+build-your-own-x/
