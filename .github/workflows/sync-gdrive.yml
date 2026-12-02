@@ -33,7 +33,7 @@ jobs:
         env:
           GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
         run: |
-          rclone sync . "gdrive:DeskFlow" \
+          rclone sync . "gdrive:" \
             --drive-root-folder-id "$GDRIVE_FOLDER_ID" \
             --exclude ".git/**" \
             --exclude ".github/**" \
@@ -42,12 +42,12 @@ jobs:
             --exclude "*.env" \
             --checksum \
             --fast-list \
-            --transfers 2 \
-            --checkers 4 \
-            --tpslimit 3 \
-            --tpslimit-burst 3 \
-            --drive-pacer-min-sleep 200ms \
-            --drive-pacer-burst 10 \
+            --transfers 4 \
+            --checkers 8 \
+            --tpslimit 6 \
+            --tpslimit-burst 6 \
+            --drive-pacer-min-sleep 100ms \
+            --drive-pacer-burst 20 \
             --retries 5 \
             --retries-sleep 30s \
             --verbose
