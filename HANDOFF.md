@@ -5,10 +5,10 @@
 
 ## 仓库定位
 
-- 代码仓库：`CaiQingsong8/Personal`
-- 当前分支：`codex/deskflow-calendar-sync`（推送后与 `origin/main` 一致）
+- 代码仓库：`CaiQingsong8/DeskFlow`
+- 当前分支：`main`
 - 历史发布基线：`v1.6.13`（历史标签 `v1.6.0`–`v1.6.13` 保留）
-- 项目目录：`桌面清单`（在 `/Users/apple/Aohua/DeskFlow-dev/桌面清单`）
+- 项目目录：`桌面清单`（在 `/Users/apple/Self/DeskFlow/桌面清单`）
 - 版本：`1.6.15`（build `33`），最低 macOS 13.0，Universal 2
 - 详细交接：[`桌面清单/HANDOFF.md`](桌面清单/HANDOFF.md)
 
